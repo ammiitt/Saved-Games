@@ -1,0 +1,11 @@
+﻿# .NET / Visual Studio (API)
+API/bin/
+API/obj/
+API/.vs/
+*.user
+*.suo
+TestResults/
+
+# OS junk
+Thumbs.db
+.DS_Store
